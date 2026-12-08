@@ -1,3 +1,5 @@
+[일반] [교수학습센터] 2026-2 학습법 특강 "바이브 코딩부터 AI 에이전트까지: 대학생을 위한 실전 AI 치트키"|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53801&tpage=1&searchKey=1&searchVal=&srCategoryId=
+[일반] [교수학습센터] 2026 학생 AI 활용사례 공모전(~12. 27(일), 총상금180만원)|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53758&tpage=1&searchKey=1&searchVal=&srCategoryId=
 [일반] [공학교육혁신센터] 바이브 코딩 엔지니어링 마스터 클래스(~12/22)|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53812&tpage=1&searchKey=1&searchVal=&srCategoryId=
 [일반] [공학교육혁신센터]AI 실무 트렌드 마스터: Web app 빌드업 챌린지(~12/29)|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53809&tpage=1&searchKey=1&searchVal=&srCategoryId=
 [일반] [도봉구청년창업센터] 2027년 신규 입주기업 모집(~12.17)|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53791&tpage=1&searchKey=1&searchVal=&srCategoryId=
@@ -5,8 +7,6 @@
 [일반] [로봇특성화대학사업단] 2026 첨단산업 로봇 특성화대학사업 양성과정 지원 안내(5차 모집)|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53814&tpage=1&searchKey=1&searchVal=&srCategoryId=
 [일반] [HUSS-글로벌공생] 2026학년도 동계 취업역량강화 캠프 참가자 모집 안내|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53765&tpage=1&searchKey=1&searchVal=&srCategoryId=
 [국제학생] [Alumni Interview Relay12] From International Student to Software Developer in Korea: Universe|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53802&tpage=1&searchKey=1&searchVal=&srCategoryId=
-[일반] [교수학습센터] 2026 학생 AI 활용사례 공모전(~12. 27(일), 총상금180만원)|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53758&tpage=1&searchKey=1&searchVal=&srCategoryId=
-[일반] [교수학습센터] 2026-2 학습법 특강 "바이브 코딩부터 AI 에이전트까지: 대학생을 위한 실전 AI 치트키"|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53801&tpage=1&searchKey=1&searchVal=&srCategoryId=
 [학생] [재학생 법정의무교육] 2026 폭력예방교육 수강 안내 (모든 재학생 필수 이수 항목)|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=52442&tpage=1&searchKey=1&searchVal=&srCategoryId=
 [일반] 『2026학년도 동계 노원 대학 연합 창업캠프』 참가자 모집(~12.18.(금))|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53726&tpage=1&searchKey=1&searchVal=&srCategoryId=
 [등록/장학] 2026년 하반기 사랑나눔장학생 모집 안내|https://www.kw.ac.kr/ko/life/notice.jsp?BoardMode=view&DUID=53800&tpage=1&searchKey=1&searchVal=&srCategoryId=
